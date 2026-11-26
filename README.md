@@ -66,5 +66,5 @@ Gerenciador inteligente de tarefas que permite criar, consultar e atualizar ativ
 ## 📫 Contato
 
 - **LinkedIn:** [augusto-heitor-developer](https://www.linkedin.com/in/augusto-heitor-developer/)
-- **E-mail:** auuheitor@gmail.com
+- **E-mail:** augustofontes.dev@gmail.com
 - **YouTube:** [@ajuda.programador](https://www.youtube.com/@ajuda.programador)
