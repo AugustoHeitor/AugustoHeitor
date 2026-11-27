@@ -11,7 +11,7 @@ Já atuei em projetos na **Weeke, Tecnobit Sistemas e WarCamp**, além de aplica
 📌 **Atualmente:** buscando oportunidades como **Desenvolvedor Full Stack / Back-end**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/augusto-heitor-developer/)
-[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:auuheitor@gmail.com)
+[![E-mail](https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:augustofontes.dev@gmail.com)
 
 ---
 
